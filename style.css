@@ -99,7 +99,7 @@ input:focus-visible {
   grid-template-columns: 1.35fr 1fr;
   gap: 2.5rem 3rem;
   align-items: start;
-  padding: 3.25rem 0 3rem;
+  padding: 2.75rem 0 2.25rem;
 }
 
 .hero h1 {
@@ -117,15 +117,42 @@ input:focus-visible {
   margin: 0 0 1.5rem;
 }
 
-.manifesto {
-  margin: 0 0 1.75rem;
-  padding: 1rem 0;
+.manifesto-banner {
   border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  padding: 2.5rem 0 2.75rem;
+}
+
+.manifesto-kicker {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin: 0 0 0.65rem;
+}
+
+.manifesto-headline {
   font-family: var(--serif);
-  font-size: 1.125rem;
-  line-height: 1.5;
+  font-size: clamp(2.25rem, 6vw, 4.6rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
   color: var(--ink);
+  margin: 0 0 1rem;
+}
+
+.manifesto-sub {
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  line-height: 1.45;
+  max-width: 48ch;
+  color: var(--muted);
+  margin: 0;
+}
+
+.manifesto-sub strong {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .facts {
@@ -349,7 +376,15 @@ span.talk-title {
   .hero {
     grid-template-columns: 1fr;
     gap: 1.75rem;
-    padding: 2.25rem 0 2.5rem;
+    padding: 2.25rem 0 2rem;
+  }
+
+  .manifesto-banner {
+    padding: 2rem 0 2.25rem;
+  }
+
+  .manifesto-headline {
+    font-size: clamp(2.1rem, 9.5vw, 3rem);
   }
 
   .portrait {

@@ -4,7 +4,8 @@ Static personal site for David Aronchick, hosted on GitHub Pages with zero build
 
 ## Structure
 
-- `index.html`: Page content, semantic markup, all 127 talks, and a small inline filter script.
+- `index.html`: Page content, semantic markup, and all 124 talks.
+- `talks.js`: Client-side multi-facet filtering, search highlighting, and combobox autocomplete.
 - `style.css`: Responsive layout and typography.
 - `assets/headshot.jpg`: Local headshot image.
 - `CNAME`: Custom domain configuration (`davidaronchick.com`).

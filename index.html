@@ -126,10 +126,44 @@
     <section id="talks" class="section" aria-labelledby="talks-heading">
       <div class="talks-header">
         <h2 id="talks-heading">Talks</h2>
-        <span id="talk-count" class="talk-count">127 talks</span>
+        <span id="talk-count" class="talk-count" aria-live="polite">124 talks</span>
       </div>
       <div class="talk-controls">
-        <input id="talk-filter" class="talk-filter" type="search" placeholder="Filter by title, city, year, or speaker" aria-label="Filter talks">
+        <div class="talk-search-row">
+          <div class="talk-combobox">
+            <input
+              id="talk-filter"
+              class="talk-filter"
+              type="search"
+              placeholder="Search title, topic, city, year, or speaker..."
+              aria-label="Search talks"
+              role="combobox"
+              aria-autocomplete="list"
+              aria-expanded="false"
+              aria-controls="talk-suggestions"
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <button id="talk-clear-input" class="talk-clear-input" type="button" aria-label="Clear search" hidden>&times;</button>
+            <ul id="talk-suggestions" class="talk-suggestions" role="listbox" aria-label="Search suggestions" hidden></ul>
+          </div>
+          <select id="talk-year" class="talk-select" aria-label="Filter by year">
+            <option value="">All years</option>
+          </select>
+          <select id="talk-format" class="talk-select" aria-label="Filter by format">
+            <option value="">All formats</option>
+            <option value="in-person">In-person</option>
+            <option value="virtual">Virtual / Online</option>
+            <option value="podcast">Podcast</option>
+          </select>
+          <select id="talk-location" class="talk-select" aria-label="Filter by location">
+            <option value="">All locations</option>
+          </select>
+        </div>
+        <div class="talk-meta-row">
+          <div id="talk-topics" class="talk-topics" role="group" aria-label="Quick topic filters"></div>
+          <button id="talk-reset" class="talk-reset" type="button" hidden>Reset filters</button>
+        </div>
       </div>
       <ol id="talk-list" class="talk-list">
           <li class="talk-item">
@@ -398,13 +432,8 @@
             <span class="talk-location">Podcast</span>
           </li>
           <li class="talk-item">
-            <time class="talk-date" datetime="2023-02-15">2023-02-15</time>
-            <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=xASHOcdxsc0" target="_blank" rel="noopener noreferrer">Universal AI: Bringing ML to Where Your Data Is</a></div>
-            <span class="talk-location">London, England</span>
-          </li>
-          <li class="talk-item">
             <time class="talk-date" datetime="2023-02-08">2023-02-08</time>
-            <div class="talk-main"><a class="talk-title" href="https://stateofopencon.com/2023/01/11/david-aronchick/" target="_blank" rel="noopener noreferrer">State of Open Con 2023: Bacalhau: Transforming Data through Open Compute</a></div>
+            <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=xASHOcdxsc0" target="_blank" rel="noopener noreferrer">State of Open Con 2023: Bacalhau: Transforming Data through Open Compute</a></div>
             <span class="talk-location">London, UK</span>
           </li>
           <li class="talk-item">
@@ -455,7 +484,7 @@
           <li class="talk-item">
             <time class="talk-date" datetime="2022-02-16">2022-02-16</time>
             <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=68QbRgjyfMA" target="_blank" rel="noopener noreferrer">Web3 for Cloud Native Developers Why When How Why</a></div>
-            <span class="talk-location">Denver, Colorado</span>
+            <span class="talk-location">Denver, CO</span>
           </li>
           <li class="talk-item">
             <time class="talk-date" datetime="2021-10-22">2021-10-22</time>
@@ -528,9 +557,9 @@
             <span class="talk-location">Mountain View, CA</span>
           </li>
           <li class="talk-item">
-            <time class="talk-date" datetime="2019-12-17">2019-12-17</time>
-            <div class="talk-main"><a class="talk-title" href="https://www.deliveryconf.com/talks/ci-cd-and-ml-mlops-the-way-to-speed-bringing-machine-learning-to-production/" target="_blank" rel="noopener noreferrer">Weave Online User Group: Using MLOps to Bring ML to Production</a></div>
-            <span class="talk-location">Online</span>
+            <time class="talk-date" datetime="2020-01-21">2020-01-21</time>
+            <div class="talk-main"><a class="talk-title" href="https://www.deliveryconf.com/talks/ci-cd-and-ml-mlops-the-way-to-speed-bringing-machine-learning-to-production/" target="_blank" rel="noopener noreferrer">DeliveryConf 2020: CI/CD + ML == MLOps: The Way to Speed Bringing Machine Learning to Production</a></div>
+            <span class="talk-location">Seattle, WA</span>
           </li>
           <li class="talk-item">
             <time class="talk-date" datetime="2019-12-17">2019-12-17</time>
@@ -623,13 +652,8 @@
             <span class="talk-location">Shanghai, China</span>
           </li>
           <li class="talk-item">
-            <time class="talk-date" datetime="2018-10-07">2018-10-07</time>
-            <div class="talk-main"><a class="talk-title" href="https://www.facebook.com/pytorch/videos/1923067491321082/" target="_blank" rel="noopener noreferrer">PyTorch Developer Conference: PyTorch &amp; Google Cloud Platform (@ 1:04)</a></div>
-            <span class="talk-location">San Francisco, CA</span>
-          </li>
-          <li class="talk-item">
-            <time class="talk-date" datetime="2018-08-01">2018-08-01</time>
-            <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=X32q_gwHHGo&amp;t=1507s" target="_blank" rel="noopener noreferrer">PyTorch Developer Conference</a></div>
+            <time class="talk-date" datetime="2018-10-02">2018-10-02</time>
+            <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=X32q_gwHHGo&amp;t=1507s" target="_blank" rel="noopener noreferrer">PyTorch Developer Conference 2018: Cloud &amp; Academia Sessions</a></div>
             <span class="talk-location">San Francisco, CA</span>
           </li>
           <li class="talk-item">
@@ -693,11 +717,6 @@
             <span class="talk-location">San Francisco, CA</span>
           </li>
           <li class="talk-item">
-            <time class="talk-date" datetime="2018-03-07">2018-03-07</time>
-            <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=Kus2-yaDrz4" target="_blank" rel="noopener noreferrer">Cloud Engineering Podcast - GKE 1.9 with Chen Goldberg &amp; David Aronchick</a> <span class="talk-with">with Chen Goldberg</span></div>
-            <span class="talk-location">Seattle, WA</span>
-          </li>
-          <li class="talk-item">
             <time class="talk-date" datetime="2017-12-15">2017-12-15</time>
             <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=R3dVF5wWz-g" target="_blank" rel="noopener noreferrer">Kubecon NA 2017: Introducing Kubeflow - Hot Dog or Not at Scale</a> <span class="talk-with">with Vish Kannan</span></div>
             <span class="talk-location">Austin, TX</span>
@@ -705,7 +724,7 @@
           <li class="talk-item">
             <time class="talk-date" datetime="2017-12-07">2017-12-07</time>
             <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=cvGslmRrJtA" target="_blank" rel="noopener noreferrer">What's Next in Machine Learning Panel</a> <span class="talk-with">with Matt Farrellee and Kris Overholt</span></div>
-            <span class="talk-location">Austin, Texas</span>
+            <span class="talk-location">Austin, TX</span>
           </li>
           <li class="talk-item">
             <time class="talk-date" datetime="2017-10-07">2017-10-07</time>
@@ -714,7 +733,7 @@
           </li>
           <li class="talk-item">
             <time class="talk-date" datetime="2017-06-08">2017-06-08</time>
-            <div class="talk-main"><a class="talk-title" href="https://softwareengineeringdaily.com/podcasts/container-engines-with-david-aronchick-and-chen-goldberg/" target="_blank" rel="noopener noreferrer">Software Engineering Daily: Container Engines</a> <span class="talk-with">with Chen Goldberg</span></div>
+            <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=Kus2-yaDrz4" target="_blank" rel="noopener noreferrer">Software Engineering Daily: Container Engines</a> <span class="talk-with">with Chen Goldberg</span></div>
             <span class="talk-location">Podcast</span>
           </li>
           <li class="talk-item">
@@ -755,7 +774,7 @@
           <li class="talk-item">
             <time class="talk-date" datetime="2016-03-25">2016-03-25</time>
             <div class="talk-main"><a class="talk-title" href="https://www.youtube.com/watch?v=sQ2_m22_K_0" target="_blank" rel="noopener noreferrer">Kubecon EU 2016: Kubernetes State of the Union</a></div>
-            <span class="talk-location">London, England</span>
+            <span class="talk-location">London, UK</span>
           </li>
           <li class="talk-item">
             <time class="talk-date" datetime="2016-03-12">2016-03-12</time>
@@ -784,34 +803,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var input = document.getElementById("talk-filter");
-      var list = document.getElementById("talk-list");
-      var countEl = document.getElementById("talk-count");
-      var emptyEl = document.getElementById("talk-empty");
-      if (!input || !list || !countEl || !emptyEl) return;
-
-      var items = Array.prototype.slice.call(list.children);
-      var total = items.length;
-
-      function update() {
-        var q = input.value.trim().toLowerCase();
-        var visible = 0;
-        for (var i = 0; i < items.length; i++) {
-          var item = items[i];
-          var match = !q || item.textContent.toLowerCase().indexOf(q) !== -1;
-          item.hidden = !match;
-          if (match) visible++;
-        }
-        countEl.textContent = q
-          ? visible + " of " + total + " talks"
-          : total + " talks";
-        emptyEl.hidden = visible !== 0;
-      }
-
-      input.addEventListener("input", update);
-    })();
-  </script>
+  <script src="/talks.js" defer></script>
 </body>
 </html>
